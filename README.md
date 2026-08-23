@@ -1,6 +1,6 @@
 # panduan-modifikasi-firefox
 
-# 🦊 Cara Kustomisasi Tema Minimalis Firefox (Manga Style)
+# 🦊 Cara Kustomisasi Tema Minimalis Firefox
 
 Panduan ringkas untuk memodifikasi tampilan halaman utama dan sidebar Firefox menggunakan file CSS kustom.
 
